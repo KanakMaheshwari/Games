@@ -1,0 +1,63 @@
+.slidoContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  outline: none;
+  margin-top: 20px;
+  
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  grid-template-rows: repeat(3, 120px);
+  gap: 5px;
+  margin-bottom: 20px;
+}
+
+.cell {
+  width: 120px;
+  height: 120px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 2px solid #eeeaea;
+}
+
+.blankCell {
+  width: 120px;
+  height: 120px;
+  background-color: #ebe2e2;
+  border-radius: 6px;
+}
+
+.buttonContainer {
+  display: flex;
+  gap: 15px;
+}
+
+.solveButton,
+.resetButton {
+  padding: 10px 18px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.solveButton {
+  background-color: #4caf50;
+  color: white;
+}
+
+.resetButton {
+  background-color: #ff9800;
+  color: white;
+}
+
+.solveButton:disabled,
+.resetButton:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

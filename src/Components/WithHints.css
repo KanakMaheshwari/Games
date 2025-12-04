@@ -1,0 +1,16 @@
+.Container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+
+}
+.textBox{
+    font-size: x-large;
+    font-weight: 600;
+    margin-bottom: 30px;
+    width: 200px;
+    border: 2px solid black;
+   
+}

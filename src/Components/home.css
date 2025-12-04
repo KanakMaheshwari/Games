@@ -1,0 +1,25 @@
+/* home.css */
+
+.HomePage {
+  display: flex;
+  justify-content: center; /* vertical centering */
+  align-items: center; /* horizontal centering */
+  text-align: center; /* center text */
+  gap: 20px; /* space between buttons and heading */
+  background-color: #f0f0f0; /* optional: light background */
+}
+
+.navButton {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  background-color: rgb(66, 66, 133); /* green background */
+  color: white;
+}
+
+.navButton:hover {
+  background-color: wheat;
+}
